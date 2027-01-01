@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.7.2"
+  version: "1.7.3"
 
 package:
   name: sbd-eigensolver
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/sbd-eigensolver/sbd_eigensolver-${{ version }}.tar.gz
-  sha256: f76703b5b84613b8a4b19b10cd8ddd0ffd6f06dbeb4935b083285553f1dd90d1
+  sha256: 1b88d0ae784e8d617c811b71714c8262cdc54aeb2afbd770f3f8c747e2f51af0
 
 build:
   number: 0
