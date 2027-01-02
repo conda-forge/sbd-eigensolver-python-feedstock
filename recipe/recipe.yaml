@@ -12,7 +12,7 @@ source:
   sha256: 1b88d0ae784e8d617c811b71714c8262cdc54aeb2afbd770f3f8c747e2f51af0
 
 build:
-  number: 0
+  number: 1
   # One build per MPI implementation (see conda_build_config.yaml). The prefix
   # goes in the build string so downstream recipes and users can select one,
   # e.g. `sbd-eigensolver=*=mpi_mpich_*`.
